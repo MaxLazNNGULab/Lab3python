@@ -34,11 +34,3 @@ class PublishingHouse(Book):
         price_one = self.Price(cost_per_page)
         return price_one * self.copies
 
-
-book = Book("Война и Мир", "Толстой", 1200)
-book.print()
-print("Цена книги:", book.Price(3))
-
-pub = PublishingHouse("Гарри Поттер", "Роулинг", 500, 2000, "английский")
-pub.print()
-print("Цена всего тиража:", pub.PriceAll(2))
